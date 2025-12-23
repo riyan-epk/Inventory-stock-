@@ -1,0 +1,9 @@
+const router = require("express").Router();
+const ctrl = require("../controllers/supplierController");
+
+router.get("/", ctrl.getSuppliers);
+router.post("/", ctrl.createSupplier);
+router.put("/:id", ctrl.updateSupplier);
+router.delete("/:id", ctrl.deleteSupplier);
+
+module.exports = router;
